@@ -1,0 +1,1 @@
+A penetration testing agreement is a legal document that defines what systems can be tested, what methods are allowed, and what is strictly off-limits. It protects both the pentester and the client, ensures the work is ethical, and prevents any legal or operational issues during the engagement.
